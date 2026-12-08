@@ -8,3 +8,4 @@
 {"protocol":"collector-phase-v1","phase":"reconciliation","startedAt":"2026-12-08T15:01:36.146787+00:00","endedAt":"2026-12-08T15:01:38.026666+00:00","durationSeconds":1.8798807069997565,"outcome":"returned"}
 {"protocol":"collector-phase-v1","phase":"reconciliation","startedAt":"2026-12-08T15:06:47.192328+00:00","endedAt":"2026-12-08T15:06:49.375312+00:00","durationSeconds":2.1829888580000443,"outcome":"returned"}
 {"protocol":"collector-phase-v1","phase":"reconciliation","startedAt":"2026-12-08T15:11:58.352586+00:00","endedAt":"2026-12-08T15:12:00.498009+00:00","durationSeconds":2.1454239140002755,"outcome":"returned"}
+{"protocol":"collector-phase-v1","phase":"reconciliation","startedAt":"2026-12-08T15:16:58.077120+00:00","endedAt":"2026-12-08T15:16:58.077132+00:00","durationSeconds":1.1558000096556498e-05,"outcome":"returned"}
